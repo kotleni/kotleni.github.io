@@ -1,10 +1,13 @@
-<p align="center">
-  <b>Personal website & portfolio</b><br>
-  Built with Vite, React.js, TypeScript, and love.
-</p>
+# kotleni-web
 
-<p align="center">
-  <a href="https://me.kotle.uk">Live</a>
-</p>
+Personal website. PHP + HTML + CSS, no frameworks, no JavaScript.
 
-<img src="./.github/preview5.png">
+## run locally
+
+php -S localhost:8000 -t public dev-router.php
+
+## run with docker
+
+docker compose up -d --build
+
+

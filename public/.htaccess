@@ -1,0 +1,16 @@
+DirectoryIndex index.php
+
+RewriteEngine On
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+RewriteRule ^blog/([^/.]+)\.php$ /post.php?slug=$1 [L]
+RewriteRule ^links/?$ /links.php [R=301,L]
+RewriteRule ^guestbook/?$ /guestbook.php [R=301,L]
+RewriteRule ^admin/?$ /admin.php [R=301,L]
+RewriteRule ^blog/([^/]+)/?$ /blog/$1.php [R=301,L]
+
+ErrorDocument 404 /404.php
+ErrorDocument 403 /404.php
