@@ -66,6 +66,11 @@ h2 {
   margin: 28px 0 8px;
 }
 
+h3 {
+  font-size: 16px;
+  margin: 20px 0 8px;
+}
+
 table.facts {
   border-collapse: collapse;
   font-size: 14px;
