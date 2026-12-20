@@ -14,6 +14,7 @@ function site_top($title, $desc) {
     <meta name="description" content="<?php echo e($desc); ?>" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/css/style.css" />
+    <link rel="alternate" type="application/rss+xml" title="kotleni rss" href="/feed.php" />
     <title><?php echo e($title); ?></title>
   </head>
   <body>
@@ -43,6 +44,7 @@ function site_bottom($footer = true) {
         </p>
         <p>you are visitor no. <?php echo visitor_no(); ?></p>
         <p>kotleni &middot; made with paws</p>
+        <p><a href="/feed.php">rss</a></p>
       </footer>
       <?php endif; ?>
     </div>
