@@ -44,7 +44,7 @@ function site_bottom($footer = true) {
         </p>
         <p>you are visitor no. <?php echo visitor_no(); ?></p>
         <p>kotleni &middot; made with paws</p>
-        <p><a href="/feed.php">rss</a></p>
+        <p><a href="/feed.php?raw=1">rss</a></p>
       </footer>
       <?php endif; ?>
     </div>
